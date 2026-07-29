@@ -1,0 +1,41 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===== 虚拟环境 =====
+venv/
+.venv/
+env/
+
+# ===== 敏感信息 =====
+.env
+*.env
+
+# ===== 知识库数据(体积大,可重新构建)=====
+src/knowledge_base/
+src/data/chunks.json
+src/data/chat_history.json
+
+# ===== 日志 =====
+src/logs/
+*.log
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 大文件(PDF超过GitHub限制)=====
+*.pdf
+智能无线通信.pdf
