@@ -1,0 +1,13 @@
+# 简易版 RAG Demo 依赖清单
+# 与完整版相比:
+# - 不用 sentence-transformers (BGE模型)
+# - 不用 chromadb (向量数据库)
+# - 用 scikit-learn TF-IDF + jieba BM25 替代
+# - Streamlit 前后端一体,不用 FastAPI
+
+streamlit>=1.28.0
+pypdf>=3.0.0
+jieba>=0.42.0
+scikit-learn>=1.2.0
+openai>=1.0.0
+python-dotenv>=1.0.0
